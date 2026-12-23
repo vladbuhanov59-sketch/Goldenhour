@@ -1,0 +1,15 @@
+name: GoldenHour
+version: '${project.version}'
+main: me.goldenhour.GoldenHourPlugin
+api-version: '26.3'
+description: Золотой час - закатное небо, золотые частицы и тихая мелодия в конце дня
+commands:
+  goldenhour:
+    description: Управление золотым часом
+    usage: /<command> <force|status|reload>
+    aliases: [gh]
+    permission: goldenhour.admin
+permissions:
+  goldenhour.admin:
+    description: Управление золотым часом
+    default: op
